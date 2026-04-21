@@ -1,0 +1,6 @@
+[
+    {"model": "Random Forest", "accuracy": "91.2%", "precision": "89.4%", "recall": "92.5%", "f1": "90.9%", "time": "0.1s"},
+    {"model": "SVM", "accuracy": "87.5%", "precision": "85.0%", "recall": "88.1%", "f1": "86.5%", "time": "0.0s"},
+    {"model": "XGBoost", "accuracy": "93.4%", "precision": "91.2%", "recall": "94.0%", "f1": "92.6%", "time": "0.2s"},
+    {"model": "Neural Network", "accuracy": "89.8%", "precision": "88.5%", "recall": "90.0%", "f1": "89.2%", "time": "0.1s"}
+]
